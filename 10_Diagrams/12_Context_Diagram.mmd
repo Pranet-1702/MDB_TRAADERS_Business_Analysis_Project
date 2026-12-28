@@ -1,0 +1,10 @@
+flowchart LR
+C[Customer] -->|bookings| P((MDB TRAADERS system))
+P -->|product and business information| C
+S[Staff] -->|orders, status updates| P
+P -->|order list| S
+A[Admin / Owner] -->|products, content, payments| P
+P -->|reports, alerts| A
+P -.->|chat link| W[WhatsApp]
+P -.->|directions link| M[Google Maps]
+P -.->|storefront links| X[Amazon / Flipkart]

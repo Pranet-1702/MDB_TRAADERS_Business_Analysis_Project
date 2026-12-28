@@ -1,0 +1,20 @@
+flowchart TD
+C[Customer]
+S[Staff]
+A[Admin]
+p1((1 Show catalogue))
+p2((2 Capture order))
+p3((3 Process order))
+p4((4 Manage catalogue))
+p5((5 Report))
+d1[(D1 Products)]
+d2[(D2 Orders)]
+A -->|product data| p4 --> d1
+d1 -->|details| p1 --> C
+C -->|booking| p2
+S -->|shop order| p2
+d1 --> p2 --> d2
+S -->|status| p3
+A -->|payment, assignee| p3
+p3 <--> d2
+d2 --> p5 -->|summaries, alerts| A

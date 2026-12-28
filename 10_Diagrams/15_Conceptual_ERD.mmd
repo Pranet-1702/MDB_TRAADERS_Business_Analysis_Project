@@ -1,0 +1,7 @@
+erDiagram
+CATEGORY ||--o{ PRODUCT : groups
+CUSTOMER ||--o{ ORDER : places
+ORDER ||--|{ ORDER_ITEM : contains
+PRODUCT ||--o{ ORDER_ITEM : "appears in"
+STAFF_USER |o--o{ ORDER : handles
+ORDER ||--o{ STATUS_HISTORY : records

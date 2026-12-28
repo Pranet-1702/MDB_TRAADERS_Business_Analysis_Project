@@ -1,0 +1,8 @@
+flowchart TD
+s((Start)) --> a[Log in to staff panel] --> b{Approved?}
+b -- No --> x(((Access denied)))
+b -- Yes --> c[Select Create New Order] --> d[Enter name and mobile] --> e[Add products and quantities] --> f{Required details complete?}
+f -- No --> d
+f -- Yes --> g[Save order] --> h{Saved?}
+h -- No --> g
+h -- Yes --> z(((Order in list)))

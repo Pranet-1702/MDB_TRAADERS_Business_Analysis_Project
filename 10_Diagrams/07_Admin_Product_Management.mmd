@@ -1,0 +1,13 @@
+flowchart TD
+s((Start)) --> a[Admin logs in] --> b[Open Products] --> c{Action}
+c -- Add --> d[Add New Product]
+c -- Change --> e[Edit details, rate or photo]
+c -- Visibility --> f[Hide or Set Unavailable]
+c -- Delete --> g[Confirm and delete - confirmation Proposed]
+c -- Category --> h[Add, edit or remove category]
+d --> i[Save]
+e --> i
+f --> i
+g --> i
+h --> i
+i --> j[Catalogue updated] --> z(((End)))

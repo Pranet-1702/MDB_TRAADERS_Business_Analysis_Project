@@ -1,0 +1,9 @@
+flowchart TD
+s((Start)) --> a[Customer places order at shop] --> b[Salesperson writes paper slip] --> c[Salesperson photographs slip] --> d[Photo shared in WhatsApp group] --> e{Photo uploaded properly?}
+e -- No --> x[Order may be missed]
+e -- Yes --> f[Owner checks group and tracks manually] --> g{Name and mobile recorded?}
+g -- No --> y[Customer hard to identify or contact]
+g -- Yes --> h[Staff prepare order using slips and messages]
+y --> h
+x --> z((End))
+h --> z

@@ -1,0 +1,10 @@
+flowchart TD
+s((Start)) --> a{Order source}
+a -- Website --> b[Customer books order]
+a -- Shop --> c[Salesperson creates order]
+b --> d[Order saved centrally]
+c --> d
+d --> e[Staff review: New to Accepted] --> f{Change or advance needed?}
+f -- Yes --> g[Contact customer by WhatsApp or call] --> h
+f -- No --> h[Packing] --> i[Ready] --> j[Payment recorded manually] --> k{Pickup or delivery - TBC}
+k --> l[Collected or Dispatched] --> m[Completed] --> z((End))

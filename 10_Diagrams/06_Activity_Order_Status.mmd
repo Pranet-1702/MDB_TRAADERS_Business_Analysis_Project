@@ -1,0 +1,7 @@
+flowchart TD
+s((Start)) --> a[New] --> b[Accepted] --> c[Packing] --> d[Ready] --> e{Payment received?}
+e -- No --> f[Follow up with customer] --> e
+e -- Yes --> g[Payment Received] --> h{Delivery order?}
+h -- Yes --> i[Dispatched] --> j[Completed]
+h -- "No, pickup (TBC)" --> j
+j --> z(((End)))

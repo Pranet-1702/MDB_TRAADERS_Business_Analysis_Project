@@ -1,0 +1,6 @@
+flowchart TD
+s((Start)) --> a[Browse or search catalogue] --> b[Select unit and quantity] --> c[Add to booking cart] --> d{Add more?}
+d -- Yes --> a
+d -- No --> e[Enter customer details] --> f{Details valid?}
+f -- No --> e
+f -- Yes --> g[Submit booking, no online payment] --> h[System saves order] --> i[Business contacts customer] --> z(((End)))

@@ -1,0 +1,14 @@
+sequenceDiagram
+actor C as Customer
+actor S as Salesperson
+participant P as Staff panel
+participant B as Shared backend (Firebase)
+C->>S: Give order and contact details
+S->>P: Create New Order
+P->>B: Save order
+alt Saved
+ B-->>P: Order number
+ P-->>S: Order shown in list
+else Save failed
+ P-->>S: Error, retry (TBC)
+end

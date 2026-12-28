@@ -1,0 +1,11 @@
+sequenceDiagram
+actor S as Staff
+participant P as Staff or admin panel
+participant W as WhatsApp
+actor C as Customer
+S->>P: Select WhatsApp on an order
+P->>W: Open chat for customer number
+S->>W: Review or type message and send
+W->>C: Deliver message
+C-->>W: Reply
+W-->>S: Show reply

@@ -1,0 +1,17 @@
+sequenceDiagram
+actor C as Customer
+participant W as Website
+participant B as Shared backend (Firebase)
+actor S as Staff
+C->>W: Select items and submit booking
+W->>W: Check details
+alt Details valid
+ W->>B: Save order
+ B-->>W: Confirmation
+ W-->>C: Show booking reference (TBC)
+ S->>B: Open order list
+ B-->>S: New order
+ S->>C: Contact about advance and details
+else Details missing
+ W-->>C: Ask for correction
+end

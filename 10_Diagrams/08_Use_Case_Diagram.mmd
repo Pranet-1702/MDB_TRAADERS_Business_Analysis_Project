@@ -1,0 +1,20 @@
+flowchart LR
+C["Actor: Customer"]
+S["Actor: Salesperson / Staff"]
+A["Actor: Admin / Owner"]
+subgraph SYS[MDB TRAADERS system]
+ u1([View products and information])
+ u2([Book order])
+ u3([Log in])
+ u4([Create order])
+ u5([View and filter orders])
+ u6([Update order status])
+ u7([Contact customer on WhatsApp])
+ u8([Manage products, rates and categories])
+ u9([Manage content and media])
+ u10([View reports])
+ u11([Approve access])
+end
+C --- u1 & u2
+S --- u3 & u4 & u5 & u6 & u7
+A --- u3 & u5 & u8 & u9 & u10 & u11

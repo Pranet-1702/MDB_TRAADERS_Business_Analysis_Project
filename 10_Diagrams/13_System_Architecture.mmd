@@ -1,0 +1,15 @@
+flowchart TD
+subgraph U[Users]
+ c[Customer]
+ st[Staff]
+ ad[Admin]
+end
+c --> w[Website: customer, staff and admin areas - hosted on Vercel]
+st --> w
+ad --> w
+st -.-> an[Android app - private use]
+ad -.-> an
+w --> f[(Firebase / Cloud Firestore)]
+an --> f
+w --> m[Media storage - design TBC]
+w -.-> e[WhatsApp, Maps, Amazon, Flipkart]
